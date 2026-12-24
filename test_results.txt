@@ -1,0 +1,2 @@
+PASS: match checks both orientations; incompatible dimensions rejected; filtering by material and distance; reserve; repeat-reserve guard; total; cancellation; localStorage payload; empty state; escaping user HTML.
+Scope: Node VM with minimal mock DOM, not browser E2E. Real browser test blocked; no browser screenshots generated.
