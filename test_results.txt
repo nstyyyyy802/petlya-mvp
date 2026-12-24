@@ -1,2 +1,9 @@
-PASS: match checks both orientations; incompatible dimensions rejected; filtering by material and distance; reserve; repeat-reserve guard; total; cancellation; localStorage payload; empty state; escaping user HTML.
-Scope: Node VM with minimal mock DOM, not browser E2E. Real browser test blocked; no browser screenshots generated.
+PASS • 6 listings, dimensions, rotation on/off, distance, area, booking, duplicate prevention, cancellation, saved state, favorites, sorting, escaping.
+
+Проверка в Chrome, 24.12.2026
+• 6 позиций при запуске. Ткань, 85 × 60 см, 3 км — найден лён 65 × 90 см. Поворот выключен — 0 совпадений.
+• Схема раскроя — 87% площади, остаток 750 см².
+• Бронь на 250 ₽ пережила перезагрузку, отмена возвращает отрез.
+• Цена по возрастанию — 90, 110, 150 ₽. В избранное добавлена и затем удалена карточка льна.
+• Добавление «Пробного картона» за 120 ₽ — 7 карточек после перезагрузки. После снятия объявления снова 6.
+Автоматизированная часть — node test_logic.mjs. Интерфейс проверен отдельно в настольном Chrome. Серверная синхронизация и платежи не предусмотрены.
